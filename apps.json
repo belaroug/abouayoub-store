@@ -82,5 +82,17 @@
     "description": "الاصدار 1 0",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/herdmanager.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/herdmanager-v1.0.0\/herdmanager_v1.0.0.apk"
+  },
+  {
+    "id": "academy",
+    "name": "رحلة المخترق الأخلاقي",
+    "packageName": "com.pythonsec.academy",
+    "versionName": "1.0",
+    "versionCode": 1,
+    "size": "4.7 MB",
+    "category": "تعليمي",
+    "description": "الاصدار 1 0",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/academy.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/academy-v1.0\/academy_v1.0.apk"
   }
 ]
