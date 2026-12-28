@@ -130,5 +130,17 @@
     "description": "الاصدار 1 0",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/kids.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/kids-v1.0.2\/kids_v1.0.2.apk"
+  },
+  {
+    "id": "mutoonapp",
+    "name": "متون طالب العلم",
+    "packageName": "com.alqasim.mutoonapp",
+    "versionName": "1.0.0",
+    "versionCode": 1,
+    "size": "98.5 MB",
+    "category": "إسلامي \/ تعليمي",
+    "description": "الاصدار 1 0",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/mutoonapp.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/mutoonapp-v1.0.0\/mutoonapp_v1.0.0.apk"
   }
 ]
