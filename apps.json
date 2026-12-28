@@ -94,5 +94,17 @@
     "description": "الاصدار 1 0",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/academy.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/academy-v1.0\/academy_v1.0.apk"
+  },
+  {
+    "id": "parent",
+    "name": "مراقب الأبناء",
+    "packageName": "com.parentguard.parent",
+    "versionName": "1.0.0",
+    "versionCode": 1,
+    "size": "5.3 MB",
+    "category": "أدوات",
+    "description": "الاصدار 1 0",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/parent.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/parent-v1.0.0\/parent_v1.0.0.apk"
   }
 ]
