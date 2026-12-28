@@ -34,5 +34,17 @@
     "description": "الإصدار 1.0.0 من تطبيق حصون الحفظ - ورش.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/warsh.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/warsh-v1.0.0\/warsh_v1.0.0.apk"
+  },
+  {
+    "id": "smartindex",
+    "name": "فهرس الجزائر الذكي",
+    "packageName": "com.dz.smartindex",
+    "versionName": "1.0.2",
+    "versionCode": 3,
+    "size": "4.9 MB",
+    "category": "تعليمي",
+    "description": "الاصدار 1 0 الفهرس التعليمي للاطوار التعليميه",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/smartindex.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/smartindex-v1.0.2\/smartindex_v1.0.2.apk"
   }
 ]
