@@ -46,5 +46,17 @@
     "description": "الاصدار 1 0 الفهرس التعليمي للاطوار التعليميه",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/smartindex.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/smartindex-v1.0.2\/smartindex_v1.0.2.apk"
+  },
+  {
+    "id": "app",
+    "name": "زيادة إيمان",
+    "packageName": "com.ziyadaiman.app",
+    "versionName": "1.0.3",
+    "versionCode": 4,
+    "size": "5.1 MB",
+    "category": "تعليمي",
+    "description": "الاصدار 1 0 زياده الايمان",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/app.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.0.3\/app_v1.0.3.apk"
   }
 ]
