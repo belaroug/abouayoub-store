@@ -1,14 +1,14 @@
 [
   {
-    "id": "hosoon_alhifdh",
-    "name": "حصون الحفظ - ورش",
-    "packageName": "com.abouayoub.hosoon",
-    "versionName": "1.0",
+    "id": "habbibni_ilayhim",
+    "name": "حبِّبني إليهم",
+    "packageName": "com.habbibni.habbibni_ilayhim",
+    "versionName": "1.0.0",
     "versionCode": 1,
-    "size": "15 MB",
-    "category": "إسلامي / تعليمي",
-    "description": "تطبيق لتحفيظ ومراجعة القرآن الكريم برواية ورش.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/hosoon.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/v1.0/hosoon_v1.apk"
+    "size": "63.3 MB",
+    "category": "إسلامي / قرآني",
+    "description": "الإصدار الأول من تطبيق حبِّبني إليهم للقرآن الكريم.",
+    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/habbibni_ilayhim.png",
+    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/v1.0/habbibni_ilayhim_signed.apk"
   }
 ]
