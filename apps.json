@@ -118,5 +118,17 @@
     "description": "الاصدار 1 0",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/appsender.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/appsender-v1.0.0\/appsender_v1.0.0.apk"
+  },
+  {
+    "id": "kids",
+    "name": "عالم الصغار",
+    "packageName": "com.alemalsoghar.kids",
+    "versionName": "1.0.2",
+    "versionCode": 3,
+    "size": "7.5 MB",
+    "category": "إسلامي \/ تعليمي",
+    "description": "الاصدار 1 0",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/kids.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/kids-v1.0.2\/kids_v1.0.2.apk"
   }
 ]
