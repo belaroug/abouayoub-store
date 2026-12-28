@@ -190,5 +190,17 @@
     "description": "الاصدار 1 0",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/hybridremote.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/hybridremote-v1.0.0\/hybridremote_v1.0.0.apk"
+  },
+  {
+    "id": "arena",
+    "name": "ساحة الأذكياء",
+    "packageName": "com.kidsmath.arena",
+    "versionName": "1.0.0",
+    "versionCode": 1,
+    "size": "10.0 MB",
+    "category": "أدوات",
+    "description": "الاصدار 1 0",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/arena.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/arena-v1.0.0\/arena_v1.0.0.apk"
   }
 ]
