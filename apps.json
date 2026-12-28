@@ -15,12 +15,12 @@
     "id": "abouayoub_store",
     "name": "متجر أبو أيوب",
     "packageName": "com.abouayoub.store",
-    "versionName": "1.0.0",
-    "versionCode": 1,
+    "versionName": "1.0.2",
+    "versionCode": 3,
     "size": "5.4 MB",
     "category": "متجر تطبيقات",
-    "description": "متجر أبو أيوب للتطبيقات الرسمية الموثوقة.",
+    "description": "متجر أبو أيوب للتطبيقات الرسمية الموثوقة (تحديث فوري واكتشاف تلقائي للإصدارات الجديدة).",
     "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/store.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/store-v1.0/app-debug.4.apk"
+    "apkUrl": "https://github.com/belaroug/abouayoub-store-app/raw/main/releases/abouayoub-store-v1.0.2.apk"
   }
 ]
