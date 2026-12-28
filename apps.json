@@ -70,5 +70,17 @@
     "description": "الاصدار 1 0",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/htmltoimage.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/htmltoimage-v1.1\/htmltoimage_v1.1.apk"
+  },
+  {
+    "id": "herdmanager",
+    "name": "إدارة القطيع",
+    "packageName": "com.farm.herdmanager",
+    "versionName": "1.0.0",
+    "versionCode": 1,
+    "size": "2.0 MB",
+    "category": "تعليمي",
+    "description": "الاصدار 1 0",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/herdmanager.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/herdmanager-v1.0.0\/herdmanager_v1.0.0.apk"
   }
 ]
