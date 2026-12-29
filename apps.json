@@ -15,13 +15,13 @@
     "id": "warsh",
     "name": "حصون الحفظ - ورش",
     "packageName": "com.husun.alhifz.warsh",
-    "versionName": "1.0.2",
-    "versionCode": 3,
+    "versionName": "1.0.3",
+    "versionCode": 4,
     "size": "8.6 MB",
     "category": "إسلامي \/ قرآني",
     "description": "الإصدار 1.0.2 من تطبيق حصون الحفظ - ورش.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/warsh.png",
-    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/warsh-v1.0.2\/warsh_v1.0.2.apk"
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/warsh-v1.0.3\/warsh_v1.0.3.apk"
   },
   {
     "id": "arts",
