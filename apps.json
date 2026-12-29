@@ -1,1 +1,14 @@
-[] 
+[
+  {
+    "id": "store",
+    "name": "متجر أبو أيوب",
+    "packageName": "com.abouayoub.store",
+    "versionName": "2.1.1",
+    "versionCode": 6,
+    "size": "4.8 MB",
+    "category": "أدوات",
+    "description": "الإصدار 2.1.1 من تطبيق متجر أبو أيوب.",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/store-v2.1.1\/store_v2.1.1.apk"
+  }
+]
