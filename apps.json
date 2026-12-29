@@ -166,5 +166,17 @@
     "description": "الإصدار 2.1.1 من تطبيق متجر أبو أيوب.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.0.4\/app_v1.0.4.apk"
+  },
+  {
+    "id": "arena",
+    "name": "ساحة الأذكياء",
+    "packageName": "com.kidsmath.arena",
+    "versionName": "1.0.1",
+    "versionCode": 2,
+    "size": "10.0 MB",
+    "category": "تعليمي",
+    "description": "الإصدار 1.0.1 ساحة الاذكياء",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/arena.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/arena-v1.0.1\/arena_v1.0.1.apk"
   }
 ]
