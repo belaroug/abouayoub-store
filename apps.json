@@ -82,5 +82,17 @@
     "description": "الإصدار 2.1.1 من تطبيق متجر أبو أيوب.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/academy.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/academy-v1.2\/academy_v1.2.apk"
+  },
+  {
+    "id": "smartindex",
+    "name": "فهرس الجزائر الذكي",
+    "packageName": "com.dz.smartindex",
+    "versionName": "1.0.3",
+    "versionCode": 4,
+    "size": "4.8 MB",
+    "category": "تعليمي",
+    "description": "الإصدار 2.1.1 من تطبيق متجر أبو أيوب.",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/smartindex.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/smartindex-v1.0.3\/smartindex_v1.0.3.apk"
   }
 ]
