@@ -190,5 +190,17 @@
     "description": "الإصدار 1.0.1 نور الذكر",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.0.1\/app_v1.0.1.apk"
+  },
+  {
+    "id": "com_pdfstudiopro_app",
+    "name": "PDF Studio Pro",
+    "packageName": "com.pdfstudiopro.app",
+    "versionName": "1.0.0",
+    "versionCode": 1,
+    "size": "13.3 MB",
+    "category": "أدوات",
+    "description": "الإصدار 1.0.0 من تطبيق PDF Studio Pro.",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/com_pdfstudiopro_app.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.0.0\/com_pdfstudiopro_app_v1.0.0.apk"
   }
 ]
