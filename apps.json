@@ -122,7 +122,7 @@
   {
     "id": "app-v2_0_1",
     "name": "خاتم القرآن - الإصدار 2.0.1",
-    "packageName": "",
+    "packageName": "com.khatimalquran.app",
     "versionName": "app-v2.0.1",
     "versionCode": 1,
     "size": "1.2 MB",
