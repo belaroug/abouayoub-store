@@ -130,5 +130,17 @@
     "description": "الإصدار 2.1.1 من تطبيق متجر أبو أيوب.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v2.0.1\/app_v2.0.1.apk"
+  },
+  {
+    "id": "appsender",
+    "name": "App Sender - مرسل التطبيقات",
+    "packageName": "com.example.appsender",
+    "versionName": "1.0.0",
+    "versionCode": 1,
+    "size": "4.7 MB",
+    "category": "أدوات",
+    "description": "الإصدار 1.0.3 من تطبيق عالم الصغار.",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/appsender.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/appsender-v1.0.0\/appsender_v1.0.0.apk"
   }
 ]
