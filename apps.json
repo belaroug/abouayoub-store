@@ -10,5 +10,17 @@
     "description": "الإصدار 2.1.1 من تطبيق متجر أبو أيوب.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/store-v2.1.1\/store_v2.1.1.apk"
+  },
+  {
+    "id": "warsh",
+    "name": "حصون الحفظ - ورش",
+    "packageName": "com.husun.alhifz.warsh",
+    "versionName": "1.0.1",
+    "versionCode": 2,
+    "size": "8.6 MB",
+    "category": "أدوات",
+    "description": "الإصدار 2.1.1 من تطبيق متجر أبو أيوب.",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/warsh.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/warsh-v1.0.1\/warsh_v1.0.1.apk"
   }
 ]
