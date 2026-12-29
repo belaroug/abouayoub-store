@@ -61,15 +61,15 @@
   },
   {
     "id": "app",
-    "name": "رفيق التقوى",
-    "packageName": "com.rafiqaltaqwa.app",
-    "versionName": "1.1.1",
-    "versionCode": 4,
-    "size": "2.1 MB",
-    "category": "إسلامي \/ قرآني",
-    "description": "الإصدار 1.0.1 رفيق التقوى",
+    "name": "حاجب الإعلانات",
+    "packageName": "com.adblocker.app",
+    "versionName": "1.0.2",
+    "versionCode": 3,
+    "size": "1.9 MB",
+    "category": "أدوات",
+    "description": "الإصدار 1.0.2 من تطبيق حاجب الإعلانات.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/app.png",
-    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.1.1\/app_v1.1.1.apk"
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.0.2\/app_v1.0.2.apk"
   },
   {
     "id": "academy",
