@@ -61,15 +61,15 @@
   },
   {
     "id": "app",
-    "name": "خاتم القرآن",
-    "packageName": "com.khatimalquran.app",
-    "versionName": "2.0.1",
-    "versionCode": 3,
-    "size": "1.2 MB",
-    "category": "إسلامي \/ تعليمي",
+    "name": "زيادة إيمان",
+    "packageName": "com.ziyadaiman.app",
+    "versionName": "1.0.4",
+    "versionCode": 5,
+    "size": "5.1 MB",
+    "category": "إسلامي \/ قرآني",
     "description": "الإصدار 2.1.1 من تطبيق متجر أبو أيوب.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/app.png",
-    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v2.0.1\/app_v2.0.1.apk"
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.0.4\/app_v1.0.4.apk"
   },
   {
     "id": "academy",
