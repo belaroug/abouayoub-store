@@ -202,5 +202,17 @@
     "description": "الإصدار 1.0.0 من تطبيق PDF Studio Pro.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/com_pdfstudiopro_app.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.0.0\/com_pdfstudiopro_app_v1.0.0.apk"
+  },
+  {
+    "id": "hammil",
+    "name": "حمّل",
+    "packageName": "com.abouayoub.hammil",
+    "versionName": "1.3.0",
+    "versionCode": 5,
+    "size": "86.2 MB",
+    "category": "أدوات",
+    "description": "الإصدار 1.3.0 من تطبيق حمّل.",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/hammil.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/hammil-v1.3.0\/hammil_v1.3.0.apk"
   }
 ]
