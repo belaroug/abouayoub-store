@@ -61,15 +61,15 @@
   },
   {
     "id": "app",
-    "name": "نور الأذكار",
-    "packageName": "com.nooradhkar.app",
-    "versionName": "1.0.1",
-    "versionCode": 2,
-    "size": "5.1 MB",
+    "name": "رفيق التقوى",
+    "packageName": "com.rafiqaltaqwa.app",
+    "versionName": "1.1.1",
+    "versionCode": 4,
+    "size": "2.1 MB",
     "category": "إسلامي \/ قرآني",
-    "description": "الإصدار 1.0.1 نور الذكر",
+    "description": "الإصدار 1.0.1 رفيق التقوى",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/app.png",
-    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.0.1\/app_v1.0.1.apk"
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.1.1\/app_v1.1.1.apk"
   },
   {
     "id": "academy",
