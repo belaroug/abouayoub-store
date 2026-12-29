@@ -94,5 +94,17 @@
     "description": "الإصدار 2.1.1 من تطبيق متجر أبو أيوب.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/smartindex.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/smartindex-v1.0.3\/smartindex_v1.0.3.apk"
+  },
+  {
+    "id": "kids",
+    "name": "عالم الصغار",
+    "packageName": "com.alemalsoghar.kids",
+    "versionName": "1.0.3",
+    "versionCode": 4,
+    "size": "7.5 MB",
+    "category": "إسلامي \/ تعليمي",
+    "description": "الإصدار 1.0.3 من تطبيق عالم الصغار.",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/kids.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/kids-v1.0.3\/kids_v1.0.3.apk"
   }
 ]
