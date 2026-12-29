@@ -142,5 +142,29 @@
     "description": "الإصدار 1.0.3 من تطبيق عالم الصغار.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/appsender.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/appsender-v1.0.0\/appsender_v1.0.0.apk"
+  },
+  {
+    "id": "app-v1_1",
+    "name": "كن على بصيرة - الإصدار 1.1",
+    "packageName": "",
+    "versionName": "app-v1.1",
+    "versionCode": 1,
+    "size": "4.7 MB",
+    "category": "إصدار مباشر",
+    "description": "الإصدار 1.0.3 من كن على بصيرة",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.1\/app_v1.1.apk"
+  },
+  {
+    "id": "app-v1_0_4",
+    "name": "زيادة إيمان - الإصدار 1.0.4",
+    "packageName": "",
+    "versionName": "app-v1.0.4",
+    "versionCode": 1,
+    "size": "5.1 MB",
+    "category": "إصدار مباشر",
+    "description": "الإصدار 2.1.1 من تطبيق متجر أبو أيوب.",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.0.4\/app_v1.0.4.apk"
   }
 ]
