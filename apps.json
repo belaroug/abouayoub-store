@@ -58,5 +58,17 @@
     "description": "الإصدار 2.1.1 من تطبيق متجر أبو أيوب.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/htmltoimage.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/htmltoimage-v1.2\/htmltoimage_v1.2.apk"
+  },
+  {
+    "id": "app",
+    "name": "خاتم القرآن",
+    "packageName": "com.khatimalquran.app",
+    "versionName": "2.0.1",
+    "versionCode": 3,
+    "size": "1.2 MB",
+    "category": "إسلامي \/ تعليمي",
+    "description": "الإصدار 2.1.1 من تطبيق متجر أبو أيوب.",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/app.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v2.0.1\/app_v2.0.1.apk"
   }
 ]
