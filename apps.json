@@ -226,17 +226,5 @@
     "description": "الإصدار 1.0.2 من تطبيق حاجب الإعلانات.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/hybridremote.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/hybridremote-v1.0.1\/hybridremote_v1.0.1.apk"
-  },
-  {
-    "id": "irisreceiver",
-    "name": "مستقبل ريموت IRIS",
-    "packageName": "com.smarttv.irisreceiver",
-    "versionName": "1.0.1",
-    "versionCode": 2,
-    "size": "2.4 MB",
-    "category": "أدوات",
-    "description": "الإصدار 1.0.1",
-    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/irisreceiver.png",
-    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/irisreceiver-v1.0.1\/irisreceiver_v1.0.1.apk"
   }
 ]
