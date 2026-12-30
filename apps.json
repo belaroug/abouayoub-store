@@ -240,9 +240,9 @@
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/irisreceiver-v1.0.1\/irisreceiver_v1.0.1.apk"
   },
   {
-    "id": "app-v1_1_1",
+    "id": "rafiqaltaqwa",
     "name": "رفيق التقوى - الإصدار 1.1.1",
-    "packageName": "",
+    "packageName": "com.rafiqaltaqwa.app",
     "versionName": "app-v1.1.1",
     "versionCode": 1,
     "size": "2.1 MB",
