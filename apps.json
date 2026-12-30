@@ -226,5 +226,29 @@
     "description": "الإصدار 1.0.2 من تطبيق حاجب الإعلانات.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/hybridremote.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/hybridremote-v1.0.1\/hybridremote_v1.0.1.apk"
+  },
+  {
+    "id": "irisreceiver-v1_0_1",
+    "name": "مستقبل ريموت IRIS - الإصدار 1.0.1",
+    "packageName": "",
+    "versionName": "irisreceiver-v1.0.1",
+    "versionCode": 1,
+    "size": "2.4 MB",
+    "category": "إصدار مباشر",
+    "description": "الإصدار 1.0.1",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/irisreceiver-v1.0.1\/irisreceiver_v1.0.1.apk"
+  },
+  {
+    "id": "app-v1_1_1",
+    "name": "رفيق التقوى - الإصدار 1.1.1",
+    "packageName": "",
+    "versionName": "app-v1.1.1",
+    "versionCode": 1,
+    "size": "2.1 MB",
+    "category": "إصدار مباشر",
+    "description": "الإصدار 1.0.1 رفيق التقوى",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.1.1\/app_v1.1.1.apk"
   }
 ]
