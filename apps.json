@@ -61,15 +61,15 @@
   },
   {
     "id": "app",
-    "name": "حاجب الإعلانات",
-    "packageName": "com.adblocker.app",
-    "versionName": "1.0.2",
-    "versionCode": 3,
-    "size": "1.9 MB",
+    "name": "DZ Price Radar",
+    "packageName": "com.dzpriceradar.app",
+    "versionName": "1.3.0",
+    "versionCode": 4,
+    "size": "5.9 MB",
     "category": "أدوات",
-    "description": "الإصدار 1.0.2 من تطبيق حاجب الإعلانات.",
+    "description": "الإصدار 1.3.0 من تطبيق DZ Price Radar.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/app.png",
-    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.0.2\/app_v1.0.2.apk"
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.3.0\/app_v1.3.0.apk"
   },
   {
     "id": "academy",
