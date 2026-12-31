@@ -299,16 +299,16 @@
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/wordbuilder-v1.0.0\/wordbuilder_v1.0.0.apk"
   },
-  {
-    "id": "wordbuilder-v1_2_0",
-    "name": "حروفي وكلماتي - الإصدار 1.2.0",
-    "packageName": "",
-    "versionName": "wordbuilder-v1.2.0",
-    "versionCode": 1,
+    {
+    "id": "wordbuilder",
+    "name": "حروفي وكلماتي",
+    "packageName": "com.abouayoub.wordbuilder",
+    "versionName": "1.2.0",
+    "versionCode": 3,
     "size": "2.0 MB",
-    "category": "إصدار مباشر",
-    "description": "الإصدار 1.2.0 من تطبيق حروفي وكلماتي.",
-    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
-    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/wordbuilder-v1.2.0\/wordbuilder_v1.2.0.apk"
+    "category": "تعليمي",
+    "description": "تطبيق تعليمي لتشكيل الكلمات العربية والإنجليزية بالصوت والصورة، مع 4 نماذج فروض رياضيات للسنة الأولى ابتدائي مقروءة بصوت كريم.",
+    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/wordbuilder.png",
+    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/wordbuilder-v1.2.0/wordbuilder_v1.2.0.apk"
   }
 ]
