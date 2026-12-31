@@ -1,12 +1,10 @@
 {
-  "updatedAt": "2026-12-31T09:43:15Z",
-  "totalDownloads": 101,
+  "updatedAt": "2026-12-31T09:51:44Z",
+  "totalDownloads": 97,
   "byUrl": {
     "https://github.com/belaroug/abouayoub-store/releases/download/wordbuilder-v1.2.0/wordbuilder_v1.2.0.apk": 3,
-    "https://github.com/belaroug/abouayoub-store/releases/download/wordbuilder-v1.0.0/wordbuilder_v1.0.0.apk": 3,
     "https://github.com/belaroug/abouayoub-store/releases/download/warshshinqiti-v2.2.0/warshshinqiti_v2.2.0.apk": 0,
     "https://github.com/belaroug/abouayoub-store/releases/download/dzexams-v1.3.0/dzexams_v1.3.0.apk": 1,
-    "https://github.com/belaroug/abouayoub-store/releases/download/warshshinqiti-v1.0.0/warshshinqiti_v1.0.0.apk": 1,
     "https://github.com/belaroug/abouayoub-store/releases/download/app-v1.3.0/app_v1.3.0.apk": 1,
     "https://github.com/belaroug/abouayoub-store/releases/download/warsh-v1.0.3/warsh_v1.0.3.apk": 7,
     "https://github.com/belaroug/abouayoub-store/releases/download/store-v2.1.1/store_v2.1.1.apk": 16,
@@ -32,10 +30,8 @@
   },
   "byAssetName": {
     "wordbuilder_v1.2.0.apk": 3,
-    "wordbuilder_v1.0.0.apk": 3,
     "warshshinqiti_v2.2.0.apk": 0,
     "dzexams_v1.3.0.apk": 1,
-    "warshshinqiti_v1.0.0.apk": 1,
     "app_v1.3.0.apk": 1,
     "warsh_v1.0.3.apk": 7,
     "store_v2.1.1.apk": 16,
