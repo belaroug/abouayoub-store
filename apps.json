@@ -310,5 +310,17 @@
     "description": "الإصدار 1.0.0 من تطبيق خريطة أصول الفقه.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/wordbuilder-v1.0.0\/wordbuilder_v1.0.0.apk"
+  },
+  {
+    "id": "wordbuilder-v1_2_0",
+    "name": "حروفي وكلماتي - الإصدار 1.2.0",
+    "packageName": "",
+    "versionName": "wordbuilder-v1.2.0",
+    "versionCode": 1,
+    "size": "2.0 MB",
+    "category": "إصدار مباشر",
+    "description": "الإصدار 1.2.0 من تطبيق حروفي وكلماتي.",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/wordbuilder-v1.2.0\/wordbuilder_v1.2.0.apk"
   }
 ]
