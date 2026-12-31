@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>متجر أبو أيوب للتطبيقات</title>
+  <meta name="description" content="المتجر الرسمي لتطبيقات أبو أيوب على أندرويد — تصفّح التطبيقات وشاهد عدد مرات التحميل المباشر وحمّل أحدث إصدارات APK بأمان." />
+  <link rel="icon" type="image/png" href="icons/store.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="icons/store.png" alt="شعار متجر أبو أيوب" class="brand-logo" />
+        <div class="brand-text">
+          <h1>متجر أبو أيوب للتطبيقات</h1>
+          <p class="brand-subtitle">تطبيقات أندرويد رسمية موثوقة بتحديثات مباشرة</p>
+        </div>
+      </div>
+
+      <div class="header-stats" aria-label="إحصائيات المتجر">
+        <div class="stat-chip" id="statApps">
+          <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 4h7v7H4V4zm9 0h7v7h-7V4zM4 13h7v7H4v-7zm9 0h7v7h-7v-7z" fill="currentColor" />
+          </svg>
+          <span class="stat-value" id="totalAppsCount">—</span>
+          <span class="stat-label">تطبيق</span>
+        </div>
+        <div class="stat-chip stat-chip-downloads" id="statDownloads">
+          <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 0 1 1.4-1.42L11 13.59V4a1 1 0 0 1 1-1zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1a1 1 0 0 1 1-1z" fill="currentColor" />
+          </svg>
+          <span class="stat-value" id="totalDownloadsCount">—</span>
+          <span class="stat-label">إجمالي التحميلات</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="controls-bar" aria-label="البحث والتصفية">
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M11 4a7 7 0 1 1 0 14 7 7 0 0 1 0-14zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6.71 10.29 3 3a1 1 0 0 1-1.42 1.42l-3-3a1 1 0 0 1 1.42-1.42z" fill="currentColor" />
+        </svg>
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="ابحث عن تطبيق بالاسم أو الوصف أو الحزمة…"
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="sort-wrap">
+        <label for="sortSelect" class="sr-only">الترتيب حسب</label>
+        <select id="sortSelect" class="sort-select">
+          <option value="downloads">الأكثر تحميلاً</option>
+          <option value="default">الترتيب الافتراضي</option>
+          <option value="name">الاسم (أ - ي)</option>
+          <option value="size">الأكبر حجماً</option>
+        </select>
+
+        <button type="button" id="btnRefresh" class="btn-refresh" title="تحديث عدد التحميلات" aria-label="تحديث البيانات وعدد التحميلات">
+          <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M17.65 6.35A7.95 7.95 0 0 0 12 4a8 8 0 1 0 7.75 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" fill="currentColor" />
+          </svg>
+          <span>تحديث</span>
+        </button>
+      </div>
+    </section>
+
+    <nav class="category-chips" id="categoryChips" aria-label="تصنيفات التطبيقات"></nav>
+
+    <div id="statusNotice" class="status-notice" hidden></div>
+
+    <section id="appsGrid" class="apps-grid" aria-label="قائمة التطبيقات"></section>
+
+    <div id="emptyState" class="empty-state" hidden>
+      <p>لم يتم العثور على تطبيقات مطابقة لبحثك.</p>
+      <button type="button" id="btnClearFilters" class="btn-secondary">إظهار جميع التطبيقات</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>متجر أبو أيوب للتطبيقات — البيانات وعدد مرات التحميل تُجلب مباشرة من GitHub Releases.</p>
+      <a href="https://github.com/belaroug/abouayoub-store" target="_blank" rel="noopener noreferrer" class="footer-link">مستودع المتجر على GitHub</a>
+    </div>
+  </footer>
+
+  <dialog id="detailsDialog" class="details-dialog" aria-labelledby="dialogAppName">
+    <div class="dialog-card">
+      <div class="dialog-head">
+        <img id="dialogIcon" src="icons/store.png" alt="" class="dialog-icon" />
+        <div class="dialog-titles">
+          <h2 id="dialogAppName"></h2>
+          <p id="dialogCategory" class="dialog-category"></p>
+        </div>
+        <button type="button" id="btnCloseDialog" class="btn-close" aria-label="إغلاق">×</button>
+      </div>
+
+      <div class="dialog-metrics">
+        <div class="metric-item">
+          <span class="metric-label">التحميلات</span>
+          <span class="metric-value metric-downloads" id="dialogDownloads"></span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-label">الإصدار</span>
+          <span class="metric-value" id="dialogVersion"></span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-label">الحجم</span>
+          <span class="metric-value" id="dialogSize"></span>
+        </div>
+      </div>
+
+      <p id="dialogDesc" class="dialog-desc"></p>
+
+      <div class="dialog-package" id="dialogPackageWrap">
+        <span class="pkg-label">اسم الحزمة:</span>
+        <code id="dialogPackage" dir="ltr"></code>
+      </div>
+
+      <div class="dialog-actions">
+        <a id="dialogDownloadBtn" href="#" class="btn-download btn-download-lg" rel="noopener noreferrer">
+          <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 0 1 1.4-1.42L11 13.59V4a1 1 0 0 1 1-1zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1a1 1 0 0 1 1-1z" fill="currentColor" />
+          </svg>
+          <span>تحميل ملف APK</span>
+        </a>
+        <button type="button" id="btnCloseDialogFooter" class="btn-secondary">إغلاق</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
