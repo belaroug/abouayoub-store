@@ -274,5 +274,17 @@
     "description": "الإصدار 1.0.2 من تطبيق حاجب الإعلانات.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.0.2\/app_v1.0.2.apk"
+  },
+  {
+    "id": "dzexams",
+    "name": "الاختبارات الذكية",
+    "packageName": "com.abouayoub.dzexams",
+    "versionName": "1.3.0",
+    "versionCode": 5,
+    "size": "79.2 MB",
+    "category": "تعليمي",
+    "description": "الإصدار 1.3.0 من تطبيق الاختبارات الذكية.",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/dzexams.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/dzexams-v1.3.0\/dzexams_v1.3.0.apk"
   }
 ]
