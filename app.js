@@ -7,7 +7,7 @@
   const CACHE_TTL_MS = 2 * 60 * 1000;
 
   const DOWNLOAD_ICON_SVG = `
-    <svg viewBox="0 0 24 24" aria-hidden="true">
+    <svg class="icon-sm" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
       <path d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 0 1 1.4-1.42L11 13.59V4a1 1 0 0 1 1-1zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1a1 1 0 0 1 1-1z" fill="currentColor" />
     </svg>`;
 
@@ -155,6 +155,14 @@
     return data;
   }
 
+  async function fetchDownloadsSnapshot() {
+    const res = await fetch(`./downloads.json?t=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) {
+      throw new Error(`HTTP ${res.status}`);
+    }
+    return await res.json();
+  }
+
   function buildReleaseLookup(releases) {
     const byUrl = new Map();
     const byTag = new Map();
@@ -179,6 +187,13 @@
       }
     }
     return { byUrl, byTag, byAssetName, totalAllAssets };
+  }
+
+  function buildSnapshotLookup(snapshot) {
+    const byUrl = new Map(Object.entries(snapshot.byUrl || {}));
+    const byAssetName = new Map(Object.entries(snapshot.byAssetName || {}));
+    const totalAllAssets = Number(snapshot.totalDownloads || 0);
+    return { byUrl, byTag: new Map(), byAssetName, totalAllAssets };
   }
 
   function resolveIcon(app) {
@@ -269,8 +284,8 @@
                     ${DOWNLOAD_ICON_SVG}
                     <span>${escapeHtml(countLabel)}</span>
                   </span>
-                  <span class="meta-pill">v${escapeHtml(versionText)}</span>
-                  ${app.size ? `<span class="meta-pill">${escapeHtml(app.size)}</span>` : ""}
+                  <span class="meta-pill" dir="ltr">v${escapeHtml(versionText)}</span>
+                  ${app.size ? `<span class="meta-pill" dir="ltr">${escapeHtml(app.size)}</span>` : ""}
                 </div>
               </div>
             </div>
@@ -301,7 +316,9 @@
     els.dialogCategory.textContent = app.category || "عام";
     els.dialogDownloads.textContent = formatDownloadLabel(app.downloadCount);
     els.dialogVersion.textContent = app.versionName || "—";
+    els.dialogVersion.setAttribute("dir", "ltr");
     els.dialogSize.textContent = app.size || "—";
+    els.dialogSize.setAttribute("dir", "ltr");
     els.dialogDesc.textContent = app.description || "لا يوجد وصف إضافي.";
     if (app.packageName) {
       els.dialogPackageWrap.hidden = false;
@@ -321,15 +338,23 @@
     try {
       const catalog = await fetchCatalog();
       let releases = [];
+      let lookup = null;
+
       try {
         releases = await fetchReleases(forceRefresh);
+        lookup = buildReleaseLookup(releases);
         downloadsLoaded = true;
       } catch {
-        downloadsLoaded = false;
-        setNotice("تعذّر جلب عدّاد التحميلات المباشر من GitHub مؤقتاً (قد يكون الحدّ الزمني للطلبات قد استُنفد). يمكنك المحاولة لاحقاً.");
+        try {
+          const snapshot = await fetchDownloadsSnapshot();
+          lookup = buildSnapshotLookup(snapshot);
+          downloadsLoaded = true;
+        } catch {
+          lookup = { byUrl: new Map(), byTag: new Map(), byAssetName: new Map(), totalAllAssets: 0 };
+          downloadsLoaded = false;
+          setNotice("تعذّر جلب عدّاد التحميلات المباشر من GitHub مؤقتاً. يمكنك المحاولة لاحقاً.");
+        }
       }
-
-      const lookup = buildReleaseLookup(releases);
       const knownUrls = new Set();
 
       allApps = catalog.map((item) => {

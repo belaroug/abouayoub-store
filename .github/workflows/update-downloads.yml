@@ -1,0 +1,46 @@
+name: Update download counts
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  release:
+    types: [published, edited, deleted, released]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-downloads:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch download counts from GitHub Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${{ github.repository }}/releases?per_page=100" | jq '
+            {
+              updatedAt: (now | todate),
+              totalDownloads: ([.[] | select(.draft | not) | .assets[]? | select(.name | ascii_downcase | endswith(".apk")) | (.download_count // 0)] | add // 0),
+              byUrl: (
+                [.[] | select(.draft | not) | .assets[]? | select(.name | ascii_downcase | endswith(".apk")) | {key: .browser_download_url, value: (.download_count // 0)}] | from_entries
+              ),
+              byAssetName: (
+                [.[] | select(.draft | not) | .assets[]? | select(.name | ascii_downcase | endswith(".apk")) | {key: .name, value: (.download_count // 0)}] | from_entries
+              )
+            }' > downloads.json
+
+      - name: Commit updated downloads.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet downloads.json; then
+            git add downloads.json
+            git commit -m "Update downloads.json counts"
+            git push
+          else
+            echo "No changes in download counts."
+          fi
