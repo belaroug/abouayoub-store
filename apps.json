@@ -3,13 +3,13 @@
     "id": "store",
     "name": "متجر أبو أيوب",
     "packageName": "com.abouayoub.store",
-    "versionName": "2.1.1",
-    "versionCode": 6,
-    "size": "4.8 MB",
+    "versionName": "2.2.0",
+    "versionCode": 7,
+    "size": "4.4 MB",
     "category": "أدوات",
-    "description": "الإصدار 2.1.1 من تطبيق متجر أبو أيوب.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/store.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/store-v2.1.1/store_v2.1.1.apk"
+    "description": "الإصدار 2.2.0 من المتجر",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/store-v2.2.0\/store_v2.2.0.apk"
   },
   {
     "id": "warsh",
@@ -18,10 +18,10 @@
     "versionName": "1.0.3",
     "versionCode": 4,
     "size": "8.6 MB",
-    "category": "إسلامي / قرآني",
+    "category": "إسلامي \/ قرآني",
     "description": "الإصدار 1.0.3 من تطبيق حصون الحفظ - ورش.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/warsh.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/warsh-v1.0.3/warsh_v1.0.3.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/warsh.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/warsh-v1.0.3\/warsh_v1.0.3.apk"
   },
   {
     "id": "arts",
@@ -32,8 +32,8 @@
     "size": "12.0 MB",
     "category": "أدوات",
     "description": "الإصدار 1.0.1 من تطبيق رفيق الباك - آداب.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/arts.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/arts-v1.0.1/arts_v1.0.1.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/arts.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/arts-v1.0.1\/arts_v1.0.1.apk"
   },
   {
     "id": "pro",
@@ -44,8 +44,8 @@
     "size": "4.7 MB",
     "category": "تعليمي",
     "description": "الإصدار 1.1.0 من تطبيق رفيق الدراسة الجزائري.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/pro.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/pro-v1.1.0/pro_v1.1.0.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/pro.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/pro-v1.1.0\/pro_v1.1.0.apk"
   },
   {
     "id": "htmltoimage",
@@ -56,8 +56,8 @@
     "size": "4.5 MB",
     "category": "أدوات",
     "description": "الإصدار 1.2 من تطبيق HTML إلى صور.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/htmltoimage.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/htmltoimage-v1.2/htmltoimage_v1.2.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/htmltoimage.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/htmltoimage-v1.2\/htmltoimage_v1.2.apk"
   },
   {
     "id": "app",
@@ -68,8 +68,8 @@
     "size": "5.9 MB",
     "category": "أدوات",
     "description": "الإصدار 1.3.0 من تطبيق DZ Price Radar.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/app.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/app-v1.3.0/app_v1.3.0.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/app.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.3.0\/app_v1.3.0.apk"
   },
   {
     "id": "academy",
@@ -80,8 +80,8 @@
     "size": "4.7 MB",
     "category": "تعليمي",
     "description": "الإصدار 1.2 من تطبيق رحلة المخترق الأخلاقي.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/academy.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/academy-v1.2/academy_v1.2.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/academy.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/academy-v1.2\/academy_v1.2.apk"
   },
   {
     "id": "smartindex",
@@ -92,8 +92,8 @@
     "size": "4.8 MB",
     "category": "تعليمي",
     "description": "الإصدار 1.0.3 من تطبيق فهرس الجزائر الذكي.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/smartindex.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/smartindex-v1.0.3/smartindex_v1.0.3.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/smartindex.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/smartindex-v1.0.3\/smartindex_v1.0.3.apk"
   },
   {
     "id": "kids",
@@ -102,10 +102,10 @@
     "versionName": "1.0.3",
     "versionCode": 4,
     "size": "7.5 MB",
-    "category": "إسلامي / تعليمي",
+    "category": "إسلامي \/ تعليمي",
     "description": "الإصدار 1.0.3 من تطبيق عالم الصغار.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/kids.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/kids-v1.0.3/kids_v1.0.3.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/kids.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/kids-v1.0.3\/kids_v1.0.3.apk"
   },
   {
     "id": "child",
@@ -116,8 +116,8 @@
     "size": "4.6 MB",
     "category": "أدوات",
     "description": "الإصدار 1.0.1 من تطبيق مراقب الأبناء — جهاز الطفل.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/child.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/child-v1.0.1/child_v1.0.1.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/child.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/child-v1.0.1\/child_v1.0.1.apk"
   },
   {
     "id": "app-v2_0_1",
@@ -126,10 +126,10 @@
     "versionName": "2.0.1",
     "versionCode": 3,
     "size": "1.2 MB",
-    "category": "إسلامي / قرآني",
+    "category": "إسلامي \/ قرآني",
     "description": "الإصدار 2.0.1 من تطبيق خاتم القرآن.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/khatimalquran.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/app-v2.0.1/app_v2.0.1.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/khatimalquran.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v2.0.1\/app_v2.0.1.apk"
   },
   {
     "id": "appsender",
@@ -140,8 +140,8 @@
     "size": "4.7 MB",
     "category": "أدوات",
     "description": "الإصدار 1.0.0 من تطبيق App Sender - مرسل التطبيقات.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/appsender.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/appsender-v1.0.0/appsender_v1.0.0.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/appsender.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/appsender-v1.0.0\/appsender_v1.0.0.apk"
   },
   {
     "id": "app-v1_1",
@@ -150,10 +150,10 @@
     "versionName": "1.1",
     "versionCode": 2,
     "size": "4.7 MB",
-    "category": "إسلامي / تعليمي",
+    "category": "إسلامي \/ تعليمي",
     "description": "الإصدار 1.1 من تطبيق كن على بصيرة.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/store.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/app-v1.1/app_v1.1.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.1\/app_v1.1.apk"
   },
   {
     "id": "app-v1_0_4",
@@ -162,10 +162,10 @@
     "versionName": "1.0.4",
     "versionCode": 5,
     "size": "5.1 MB",
-    "category": "إسلامي / تعليمي",
+    "category": "إسلامي \/ تعليمي",
     "description": "الإصدار 1.0.4 من تطبيق زيادة إيمان.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/store.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/app-v1.0.4/app_v1.0.4.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.0.4\/app_v1.0.4.apk"
   },
   {
     "id": "arena",
@@ -176,8 +176,8 @@
     "size": "10.0 MB",
     "category": "تعليمي",
     "description": "الإصدار 1.0.1 ساحة الاذكياء",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/arena.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/arena-v1.0.1/arena_v1.0.1.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/arena.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/arena-v1.0.1\/arena_v1.0.1.apk"
   },
   {
     "id": "app-v1_0_1",
@@ -186,10 +186,10 @@
     "versionName": "1.0.1",
     "versionCode": 2,
     "size": "5.1 MB",
-    "category": "إسلامي / قرآني",
+    "category": "إسلامي \/ قرآني",
     "description": "الإصدار 1.0.1 من تطبيق نور الأذكار.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/store.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/app-v1.0.1/app_v1.0.1.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.0.1\/app_v1.0.1.apk"
   },
   {
     "id": "com_pdfstudiopro_app",
@@ -200,8 +200,8 @@
     "size": "13.3 MB",
     "category": "أدوات",
     "description": "الإصدار 1.0.0 من تطبيق PDF Studio Pro.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/com_pdfstudiopro_app.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/app-v1.0.0/com_pdfstudiopro_app_v1.0.0.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/com_pdfstudiopro_app.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.0.0\/com_pdfstudiopro_app_v1.0.0.apk"
   },
   {
     "id": "hammil",
@@ -212,8 +212,8 @@
     "size": "86.2 MB",
     "category": "أدوات",
     "description": "الإصدار 1.3.0 من تطبيق حمّل.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/hammil.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/hammil-v1.3.0/hammil_v1.3.0.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/hammil.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/hammil-v1.3.0\/hammil_v1.3.0.apk"
   },
   {
     "id": "hybridremote",
@@ -224,8 +224,8 @@
     "size": "4.7 MB",
     "category": "أدوات",
     "description": "الإصدار 1.0.1 من تطبيق ريموت التلفزيون الهجين.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/hybridremote.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/hybridremote-v1.0.1/hybridremote_v1.0.1.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/hybridremote.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/hybridremote-v1.0.1\/hybridremote_v1.0.1.apk"
   },
   {
     "id": "irisreceiver-v1_0_1",
@@ -236,8 +236,8 @@
     "size": "2.4 MB",
     "category": "أدوات",
     "description": "الإصدار 1.0.1 من تطبيق مستقبل ريموت IRIS.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/irisreceiver.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/irisreceiver-v1.0.1/irisreceiver_v1.0.1.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/irisreceiver.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/irisreceiver-v1.0.1\/irisreceiver_v1.0.1.apk"
   },
   {
     "id": "rafiqaltaqwa",
@@ -246,10 +246,10 @@
     "versionName": "1.1.1",
     "versionCode": 4,
     "size": "2.1 MB",
-    "category": "إسلامي / قرآني",
+    "category": "إسلامي \/ قرآني",
     "description": "الإصدار 1.1.1 من تطبيق رفيق التقوى.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/store.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/app-v1.1.1/app_v1.1.1.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.1.1\/app_v1.1.1.apk"
   },
   {
     "id": "warshshinqiti",
@@ -258,10 +258,10 @@
     "versionName": "2.2.0",
     "versionCode": 5,
     "size": "7.9 MB",
-    "category": "إسلامي / قرآني",
+    "category": "إسلامي \/ قرآني",
     "description": "الإصدار 2.2.0 من تطبيق المحفظ الشنقيطي - ورش.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/warshshinqiti.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/warshshinqiti-v2.2.0/warshshinqiti_v2.2.0.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/warshshinqiti.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/warshshinqiti-v2.2.0\/warshshinqiti_v2.2.0.apk"
   },
   {
     "id": "com_adblocker_app",
@@ -272,8 +272,8 @@
     "size": "1.9 MB",
     "category": "أدوات",
     "description": "الإصدار 1.0.2 من تطبيق حاجب الإعلانات.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/store.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/app-v1.0.2/app_v1.0.2.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/store.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/app-v1.0.2\/app_v1.0.2.apk"
   },
   {
     "id": "dzexams",
@@ -284,8 +284,8 @@
     "size": "79.2 MB",
     "category": "تعليمي",
     "description": "الإصدار 1.3.0 من تطبيق الاختبارات الذكية.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/dzexams.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/dzexams-v1.3.0/dzexams_v1.3.0.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/dzexams.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/dzexams-v1.3.0\/dzexams_v1.3.0.apk"
   },
   {
     "id": "wordbuilder",
@@ -296,7 +296,7 @@
     "size": "2.0 MB",
     "category": "تعليمي",
     "description": "تطبيق تعليمي لتشكيل الكلمات العربية والإنجليزية بالصوت والصورة، مع 4 نماذج فروض رياضيات للسنة الأولى ابتدائي مقروءة بصوت كريم.",
-    "iconUrl": "https://raw.githubusercontent.com/belaroug/abouayoub-store/main/icons/wordbuilder.png",
-    "apkUrl": "https://github.com/belaroug/abouayoub-store/releases/download/wordbuilder-v1.2.0/wordbuilder_v1.2.0.apk"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/wordbuilder.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/wordbuilder-v1.2.0\/wordbuilder_v1.2.0.apk"
   }
 ]
