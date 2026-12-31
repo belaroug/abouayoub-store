@@ -264,11 +264,11 @@
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/warshshinqiti-v1.0.0\/warshshinqiti_v1.0.0.apk"
   },
   {
-    "id": "app-v1_0_2",
+    "id": "com_adblocker_app",
     "name": "حاجب الإعلانات - الإصدار 1.0.2",
-    "packageName": "",
-    "versionName": "app-v1.0.2",
-    "versionCode": 1,
+    "packageName": "com.adblocker.app",
+    "versionName": "1.0.2",
+    "versionCode": 3,
     "size": "1.9 MB",
     "category": "إصدار مباشر",
     "description": "الإصدار 1.0.2 من تطبيق حاجب الإعلانات.",
