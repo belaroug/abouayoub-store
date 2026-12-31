@@ -356,10 +356,13 @@
         }
       }
       const knownUrls = new Set();
+      const knownIds = new Set();
 
       allApps = catalog.map((item) => {
         const url = String(item.apkUrl || "").trim();
         if (url) knownUrls.add(url);
+        const itemId = String(item.id || "").trim().toLowerCase();
+        if (itemId) knownIds.add(itemId);
         let downloadCount = null;
         if (downloadsLoaded) {
           if (lookup.byUrl.has(url)) {
@@ -376,13 +379,16 @@
         return { ...item, downloadCount };
       });
 
-      // Also include any unlisted APK releases directly
+      // Also include any unlisted APK releases directly (skip older versions of apps already listed)
       for (const rel of releases) {
         if (rel.draft) continue;
         const asset = (rel.assets || []).find((a) => a.name && a.name.toLowerCase().endsWith(".apk"));
         if (!asset) continue;
         const url = String(asset.browser_download_url || "").trim();
         if (!url || knownUrls.has(url)) continue;
+        const tag = String(rel.tag_name || "").toLowerCase();
+        const prefix = tag.split("-v")[0];
+        if (prefix && prefix !== "app" && knownIds.has(prefix)) continue;
         allApps.push({
           id: `release_${rel.tag_name}`,
           name: rel.name || rel.tag_name,
