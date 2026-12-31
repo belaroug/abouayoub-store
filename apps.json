@@ -314,7 +314,7 @@
   {
     "id": "wordbuilder-v1_2_0",
     "name": "حروفي وكلماتي - الإصدار 1.2.0",
-    "packageName": "",
+    "packageName": "com.abouayoub.wordbuilder",
     "versionName": "wordbuilder-v1.2.0",
     "versionCode": 1,
     "size": "2.0 MB",
