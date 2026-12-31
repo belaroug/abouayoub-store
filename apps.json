@@ -298,5 +298,17 @@
     "description": "تطبيق تعليمي لتشكيل الكلمات العربية والإنجليزية بالصوت والصورة، مع 4 نماذج فروض رياضيات للسنة الأولى ابتدائي مقروءة بصوت كريم.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/wordbuilder.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/wordbuilder-v1.2.0\/wordbuilder_v1.2.0.apk"
+  },
+  {
+    "id": "motafawiq2am",
+    "name": "متفوّق 2م",
+    "packageName": "com.abouayoub.motafawiq2am",
+    "versionName": "1.0.0",
+    "versionCode": 1,
+    "size": "5.3 MB",
+    "category": "تعليمي",
+    "description": "الإصدار 1.0.0 من تطبيق متفوّق 2م.",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/motafawiq2am.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/motafawiq2am-v1.0.0\/motafawiq2am_v1.0.0.apk"
   }
 ]
