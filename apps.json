@@ -334,5 +334,17 @@
     "description": "الإصدار 1.2 من تطبيق اتقان الانجليزية",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/android.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/android-v1.0.1\/android_v1.0.1.apk"
+  },
+  {
+    "id": "arabic2am",
+    "name": "رفيق العربية - الفصل الثاني",
+    "packageName": "com.rafiq.arabic2am",
+    "versionName": "1.0.0",
+    "versionCode": 1,
+    "size": "5.2 MB",
+    "category": "تعليمي",
+    "description": "الإصدار 1.0.0 من تطبيق رفيق العربية - الفصل الثاني.",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/arabic2am.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/arabic2am-v1.0.0\/arabic2am_v1.0.0.apk"
   }
 ]
