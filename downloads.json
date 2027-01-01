@@ -1,8 +1,9 @@
 {
-  "updatedAt": "2027-01-01T04:23:23Z",
+  "updatedAt": "2027-01-01T04:26:33Z",
   "totalDownloads": 117,
   "byUrl": {
     "https://github.com/belaroug/abouayoub-store/releases/download/francais2amt2-v1.2/francais2amt2_v1.2.apk": 0,
+    "https://github.com/belaroug/abouayoub-store/releases/download/android-v1.0.1/android_v1.0.1.apk": 0,
     "https://github.com/belaroug/abouayoub-store/releases/download/wordbuilder-v1.2.0/wordbuilder_v1.2.0.apk": 3,
     "https://github.com/belaroug/abouayoub-store/releases/download/warshshinqiti-v2.2.0/warshshinqiti_v2.2.0.apk": 2,
     "https://github.com/belaroug/abouayoub-store/releases/download/store-v2.2.0/store_v2.2.0.apk": 2,
@@ -33,6 +34,7 @@
   },
   "byAssetName": {
     "francais2amt2_v1.2.apk": 0,
+    "android_v1.0.1.apk": 0,
     "wordbuilder_v1.2.0.apk": 3,
     "warshshinqiti_v2.2.0.apk": 2,
     "store_v2.2.0.apk": 2,
