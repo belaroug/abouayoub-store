@@ -310,5 +310,17 @@
     "description": "الإصدار 1.0.0 من تطبيق متفوّق 2م.",
     "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/motafawiq2am.png",
     "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/motafawiq2am-v1.0.0\/motafawiq2am_v1.0.0.apk"
+  },
+  {
+    "id": "francais2amt2",
+    "name": "فرنسية 2 متوسط • 20\/20",
+    "packageName": "dz.edu.francais2amt2",
+    "versionName": "1.2",
+    "versionCode": 3,
+    "size": "4.6 MB",
+    "category": "تعليمي",
+    "description": "الإصدار 1.2 من تطبيق فرنسية 2 متوسط • 20\/20.",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/belaroug\/abouayoub-store\/main\/icons\/francais2amt2.png",
+    "apkUrl": "https:\/\/github.com\/belaroug\/abouayoub-store\/releases\/download\/francais2amt2-v1.2\/francais2amt2_v1.2.apk"
   }
 ]
